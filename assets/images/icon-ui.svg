@@ -1,0 +1,104 @@
+<svg
+  width="42"
+  height="32"
+  viewBox="0 0 42 32"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- ================= Cadre ================= -->
+  <rect
+    x="2"
+    y="4"
+    width="38"
+    height="24"
+    rx="4"
+    fill="url(#paint0_linear)"
+    opacity="0.15"
+  />
+
+  <!-- ================= Produit digital ================= -->
+  <!-- Écran principal -->
+  <rect
+    x="13"
+    y="7"
+    width="16"
+    height="18"
+    rx="2"
+    fill="none"
+    stroke="url(#paint1_linear)"
+    stroke-width="0.8"
+  />
+
+  <!-- Header -->
+  <rect
+    x="15"
+    y="9"
+    width="12"
+    height="2"
+    fill="url(#paint2_linear)"
+  />
+
+  <!-- Composants UI -->
+  <rect
+    x="15"
+    y="13"
+    width="6"
+    height="4"
+    rx="1"
+    fill="url(#paint2_linear)"
+  />
+  <rect
+    x="22"
+    y="13"
+    width="5"
+    height="4"
+    rx="1"
+    fill="url(#paint2_linear)"
+  />
+  <rect
+    x="15"
+    y="19"
+    width="12"
+    height="2"
+    fill="url(#paint2_linear)"
+  />
+
+  <!-- ================= Focus produit ================= -->
+  <circle
+    cx="30"
+    cy="18"
+    r="2.2"
+    fill="none"
+    stroke="url(#paint3_linear)"
+    stroke-width="0.8"
+  />
+  <circle
+    cx="30"
+    cy="18"
+    r="0.8"
+    fill="url(#paint3_linear)"
+  />
+
+  <!-- ================= Dégradés ================= -->
+  <defs>
+    <linearGradient id="paint0_linear" x1="2" y1="4" x2="40" y2="28">
+      <stop offset="0.25" stop-color="#FFDB6E" />
+      <stop offset="1" stop-color="#FFBC5E" />
+    </linearGradient>
+
+    <linearGradient id="paint1_linear" x1="13" y1="7" x2="29" y2="25">
+      <stop offset="0.25" stop-color="#FFDB6E" />
+      <stop offset="1" stop-color="#FFBC5E" />
+    </linearGradient>
+
+    <linearGradient id="paint2_linear" x1="15" y1="9" x2="27" y2="21">
+      <stop offset="0.25" stop-color="#FFDB6E" />
+      <stop offset="1" stop-color="#FFBC5E" />
+    </linearGradient>
+
+    <linearGradient id="paint3_linear" x1="28" y1="16" x2="32" y2="20">
+      <stop offset="0.25" stop-color="#FFDB6E" />
+      <stop offset="1" stop-color="#FFBC5E" />
+    </linearGradient>
+  </defs>
+</svg>
